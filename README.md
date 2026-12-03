@@ -3,6 +3,6 @@
 *A Narrative Guide to Teaching Through Change*, by Capt. Vaibhav Goutham Suresh.
 Foreword by Shri Anand Kumar, founder of Super 30 and Padma Shri awardee.
 
-Out on 7 December 2026. Website: [teachinginturbulence.com](https://teachinginturbulence.com)
+Launching soon. Website: [teachinginturbulence.com](https://teachinginturbulence.com)
 
 This repository holds the book's companion website.

@@ -3,16 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teaching in Turbulence | Capt. Vaibhav Goutham Suresh</title>
-<meta name="description" content="Teaching in Turbulence: A Narrative Guide to Teaching Through Change, by Capt. Vaibhav Goutham Suresh. Foreword by Shri Anand Kumar. Out 7 December 2026.">
+<title>Teaching in Turbulence | A Narrative Guide to Teaching Through Change by Capt. Vaibhav Goutham Suresh</title>
+<meta name="description" content="Teaching in Turbulence: A Narrative Guide to Teaching Through Change, by Capt. Vaibhav Goutham Suresh. Foreword by Shri Anand Kumar, founder of Super 30. A book for teachers in Indian higher education, launching soon.">
 <meta property="og:title" content="Teaching in Turbulence">
-<meta property="og:description" content="A book you read like a novel and use like a manual. Out 7 December 2026.">
+<meta property="og:description" content="A book you read like a novel and use like a manual. Foreword by Shri Anand Kumar. Launching soon.">
 <meta property="og:image" content="https://teachinginturbulence.com/assets/cover.jpg">
 <meta property="og:url" content="https://teachinginturbulence.com/">
 <meta property="og:type" content="book">
 <meta name="twitter:card" content="summary_large_image">
-<!-- Remove the next line when the site is approved for search engines -->
-<meta name="robots" content="noindex">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://teachinginturbulence.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,8 +74,6 @@ header{position:sticky;top:0;z-index:20;background:rgba(251,247,236,.94);backdro
 .launch-tag{position:absolute;z-index:2;left:-40px;bottom:-26px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px rgba(27,60,101,.14);font:600 13px/1.3 var(--sans);color:var(--muted)}
 .launch-tag b{display:block;font:800 20px/1.2 var(--serif);color:var(--ink)}
 .storm{position:absolute;left:-40px;bottom:-10px;width:560px;opacity:.35;pointer-events:none}
-.signup{position:relative;overflow:hidden}
-.signup-card{position:relative;z-index:1}
 
 /* Frameworks strip */
 .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
@@ -92,17 +88,15 @@ header{position:sticky;top:0;z-index:20;background:rgba(251,247,236,.94);backdro
 .cd-card::after{content:"";position:absolute;right:-60px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(closest-side,rgba(217,164,65,.45),rgba(217,164,65,0))}
 .cd-card h2{color:var(--white);font-size:28px}
 .cd-card p{margin:8px 0 0;font-size:17px}
-.cd-units{display:flex;gap:12px;position:relative;z-index:1}
-.cd-unit{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;min-width:86px;padding:14px 10px;text-align:center}
-.cd-unit b{display:block;font:800 34px/1 var(--serif);color:var(--white)}
-.cd-unit span{font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft)}
+.cd-btn{position:relative;z-index:1;background:var(--gold);color:var(--ink);white-space:nowrap}
+.cd-btn:hover{background:var(--gold-soft)}
 
 /* Sections */
 section.block{padding:96px 0}
 .section-head{max-width:760px;margin-bottom:48px}
 .section-head h2{font-size:clamp(30px,3.4vw,44px);font-weight:800}
 .section-head p{font-size:19px;color:var(--muted);margin:16px 0 0}
-.section-head .eyebrow,.signup .intro .eyebrow{font-size:13px;color:var(--gold);margin:0 0 16px}
+.section-head .eyebrow{font-size:13px;color:var(--gold);margin:0 0 16px}
 
 /* The question */
 .question{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
@@ -135,15 +129,12 @@ section.block{padding:96px 0}
 .diff p{margin:0;font-size:16px;color:var(--muted)}
 
 /* Fellows */
-.fellows-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
-.fellow{text-align:center}
-.fellow .av{width:100%;max-width:104px;margin:0 auto;aspect-ratio:1;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;background:var(--white);font:700 26px var(--serif);color:var(--ink);position:relative}
-.fellow.next .av{background:var(--paper);color:var(--muted);border-style:dashed;border-color:var(--muted)}
-.fellow .av::after{content:"";position:absolute;inset:7px;border-radius:50%;border:1px solid var(--line)}
-.fellow b{display:block;margin-top:12px;font:700 17px var(--serif);color:var(--ink)}
-.fellow span{display:block;font-size:14px;color:var(--muted)}
-.fellows-note{margin-top:40px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:22px 26px;border:1px dashed var(--gold);border-radius:16px;background:rgba(241,222,179,.28)}
-.fellows-note p{margin:0;font-weight:600;color:var(--ink)}
+.fellows-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fellow{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px}
+.fellow .av{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;background:var(--cream);font:700 22px var(--serif);color:var(--ink)}
+.fellow b{display:block;font:700 20px/1.2 var(--serif);color:var(--ink)}
+.fellow .disc{display:block;margin-top:4px;font:600 12.5px/1.35 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.fellow p{margin:8px 0 0;font-size:16px;line-height:1.5;color:var(--muted)}
 
 /* Foreword band */
 .foreword{background:var(--ink);color:#dfe7f2;padding:96px 0;position:relative;overflow:hidden}
@@ -189,20 +180,6 @@ section.block{padding:96px 0}
 .author p{margin:0 0 16px;font-size:17px}
 .author .btn{margin-top:14px}
 
-/* Signup */
-.signup{padding:96px 0}
-.signup-card{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:26px;padding:56px;box-shadow:0 30px 60px -30px rgba(27,60,101,.25)}
-.signup h2{font-size:clamp(30px,3.2vw,42px);font-weight:800}
-.signup .intro p{color:var(--muted);font-size:18px}
-.signup ul{padding:0;margin:20px 0 0;list-style:none}
-.signup ul li{padding-left:30px;position:relative;margin-bottom:10px;font-weight:600}
-.signup ul li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:2.5px solid var(--gold);border-bottom:2.5px solid var(--gold);transform:rotate(-45deg)}
-form{display:grid;gap:14px}
-label{font-weight:600;font-size:15px;color:var(--ink);display:grid;gap:6px}
-input,select{font:inherit;font-size:17px;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--cream);color:var(--text)}
-input:focus,select:focus{outline:none;border-color:var(--ink);background:var(--white)}
-form .btn{justify-content:center;border:0;cursor:pointer;margin-top:6px}
-.fine{font-size:14px;color:var(--muted);margin:0}
 
 /* Footer */
 footer{background:var(--ink);color:#c9d4e3;padding:64px 0 30px;position:relative;overflow:hidden}
@@ -226,7 +203,7 @@ footer a:hover{color:var(--white);text-decoration:underline}
   .links.open .btn{margin-top:14px;justify-content:center;border:0}
   .menu-btn{display:block}
   .hero{padding:36px 0 30px}
-  .hero-grid,.question,.author-grid,.signup-card{grid-template-columns:1fr;gap:40px}
+  .hero-grid,.question,.author-grid{grid-template-columns:1fr;gap:40px}
   .cover-wrap{order:-1}
   .cover{width:min(250px,70vw)}
   .launch-tag{display:none}
@@ -243,10 +220,8 @@ footer a:hover{color:var(--white);text-decoration:underline}
   .strip ul{justify-content:center;font-size:15px;row-gap:8px}
   .strip li+li::before{margin:0 10px}
   .cd-card{grid-template-columns:1fr;padding:28px 22px}
-  .cd-units{justify-content:space-between;gap:8px}
-  .cd-unit{min-width:0;flex:1;padding:12px 4px}
-  .cd-unit b{font-size:28px}
-  section.block,.signup{padding:68px 0}
+  .cd-btn{white-space:normal;justify-content:center}
+  section.block{padding:68px 0}
   .numbers{grid-template-columns:1fr;gap:14px;margin-top:44px}
   .num{display:flex;align-items:center;gap:18px;padding:20px 22px}
   .num b{font-size:40px;min-width:62px}
@@ -257,18 +232,25 @@ footer a:hover{color:var(--white);text-decoration:underline}
   .topic .ic{margin:0;grid-row:span 2}
   .topic h3{font-size:19px;margin-bottom:4px}
   .topic p{font-size:15.5px}
-  .fellows-grid{grid-template-columns:repeat(3,1fr);gap:16px}
-  .fellow .av{font-size:22px}
-  .author-grid .photo{max-width:320px}
-  .signup-card{padding:30px 22px}
+  .fellows-grid{grid-template-columns:1fr;gap:12px}
+  .fellow{padding:18px;grid-template-columns:48px 1fr;gap:14px}
+  .fellow .av{width:48px;height:48px;font-size:19px}
+  .author-grid .photo{max-width:320px;position:static}
   .foot-grid{grid-template-columns:1fr 1fr}
   .foot-grid > div:first-child{grid-column:1/-1}
 }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","@id":"https://teachinginturbulence.com/#website","url":"https://teachinginturbulence.com/","name":"Teaching in Turbulence"},
+ {"@type":"Book","@id":"https://teachinginturbulence.com/#book","name":"Teaching in Turbulence","alternateName":"Teaching in Turbulence: A Narrative Guide to Teaching Through Change","url":"https://teachinginturbulence.com/","image":"https://teachinginturbulence.com/assets/cover.jpg","inLanguage":"en","genre":"Education","about":["Teaching in higher education","Faculty development","NEP 2020","Outcome-based education"],"description":"A narrative guide for teachers: twelve faculty, one ten-day teaching fellowship, and the real questions of modern teaching. Foreword by Shri Anand Kumar, founder of Super 30.","author":{"@id":"https://teachinginturbulence.com/#author"}},
+ {"@type":"Person","@id":"https://teachinginturbulence.com/#author","name":"Capt. Vaibhav Goutham Suresh","jobTitle":"Author, Teaching in Turbulence","sameAs":["https://www.instagram.com/teachinginturbulence/"]}
+]}
+</script>
 </head>
 <body>
 
-<div class="announce">Out on <strong>Monday 7 December 2026</strong> &middot; <a href="#signup">Read the Prologue free</a></div>
+<div class="announce"><strong>Launching soon</strong> &middot; <a href="https://www.instagram.com/teachinginturbulence/" target="_blank" rel="noopener">Follow the journey on Instagram</a></div>
 
 <header>
   <div class="wrap nav">
@@ -277,9 +259,9 @@ footer a:hover{color:var(--white);text-decoration:underline}
       <a href="#book">The Book</a>
       <a href="#fellows">The Fellows</a>
       <a href="#author">Author</a>
-      <a href="#institutions">For Institutions</a>
+      <a href="#institutions">Who it is for</a>
       <a href="#foreword">Foreword</a>
-      <a class="btn btn-primary" href="#signup">Free Prologue</a>
+      <a class="btn btn-primary" href="https://www.instagram.com/teachinginturbulence/" target="_blank" rel="noopener">Follow on Instagram</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -293,8 +275,8 @@ footer a:hover{color:var(--white);text-decoration:underline}
       <h1>Turbulence is not something to fear. <em>It is something to navigate.</em></h1>
       <p class="lead">Every week, hundreds of young people walk into a classroom and trust that the person at the front knows how to teach them. Most of those teachers were never taught how. <strong>Teaching in Turbulence</strong> is written to close that gap.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#signup">Read the Prologue free <span class="arrow">&rarr;</span></a>
-        <a class="btn btn-ghost" href="#book">About the book</a>
+        <a class="btn btn-primary" href="#foreword" data-open-foreword>Read the foreword <span class="arrow">&rarr;</span></a>
+        <a class="btn btn-ghost" href="#fellows">Meet the fellows</a>
       </div>
       <a class="foreword-note" href="#foreword">
         <img class="mark" src="assets/ak-face.jpg" alt="Shri Anand Kumar">
@@ -303,7 +285,7 @@ footer a:hover{color:var(--white);text-decoration:underline}
     </div>
     <div class="cover-wrap">
       <img class="cover" src="assets/cover.jpg" alt="Cover of Teaching in Turbulence by Capt. Vaibhav Goutham Suresh">
-      <div class="launch-tag">Out on<b>7 December 2026</b></div>
+      <div class="launch-tag"><b>Launching soon</b></div>
     </div>
   </div>
 </section>
@@ -319,14 +301,10 @@ footer a:hover{color:var(--white);text-decoration:underline}
   <div class="wrap">
     <div class="cd-card">
       <div>
-        <h2>Cleared for take-off on 7 December</h2>
-        <p>Teaching in Turbulence arrives on Monday 7 December 2026. Read the Prologue now and be the first to know when it is out.</p>
+        <h2>Cleared for take-off soon</h2>
+        <p>Teaching in Turbulence is launching soon. Follow the journey on Instagram for launch news, ideas from the book and stories from the fellowship.</p>
       </div>
-      <div class="cd-units" id="cd">
-        <div class="cd-unit"><b id="d">14</b><span>Days</span></div>
-        <div class="cd-unit"><b id="h">00</b><span>Hours</span></div>
-        <div class="cd-unit"><b id="m">00</b><span>Minutes</span></div>
-      </div>
+      <a class="btn cd-btn" href="https://www.instagram.com/teachinginturbulence/" target="_blank" rel="noopener">Follow @teachinginturbulence <span class="arrow">&rarr;</span></a>
     </div>
   </div>
 </section>
@@ -393,25 +371,21 @@ footer a:hover{color:var(--white);text-decoration:underline}
     <div class="section-head">
       <p class="eyebrow">The Fellowship</p>
       <h2>Meet the twelve</h2>
-      <p>Twelve faculty from different disciplines, institutions and stages of a career, each carrying their own turbulence into the fellowship.</p>
+      <p>Twelve faculty from different disciplines, institutions and stages of a career, each carrying their own turbulence into a ten-day fellowship led by a former pilot turned Dean.</p>
     </div>
     <div class="fellows-grid">
-      <div class="fellow"><div class="av">A</div><b>Aarav</b></div>
-      <div class="fellow"><div class="av">R</div><b>Rangarajan</b></div>
-      <div class="fellow"><div class="av">J</div><b>Joseph</b></div>
-      <div class="fellow"><div class="av">K</div><b>Kavya</b></div>
-      <div class="fellow"><div class="av">M</div><b>Meera</b></div>
-      <div class="fellow"><div class="av">S</div><b>Sunita</b></div>
-      <div class="fellow"><div class="av">A</div><b>Aloy</b></div>
-      <div class="fellow"><div class="av">F</div><b>Faiz</b></div>
-      <div class="fellow"><div class="av">L</div><b>Lakshmi</b></div>
-      <div class="fellow"><div class="av">G</div><b>Grace</b></div>
-      <div class="fellow"><div class="av">T</div><b>Tarun</b></div>
-      <div class="fellow"><div class="av">A</div><b>Anjali</b></div>
-    </div>
-    <div class="fellows-note">
-      <p>Full profiles of all twelve fellows will be revealed on 30 November.</p>
-      <a class="btn btn-ghost" href="#signup">Notify me <span class="arrow">&rarr;</span></a>
+      <div class="fellow"><div class="av">A</div><div><b>Aarav</b><span class="disc">Mechanical Engineering</span><p>Four months into his first job: brilliant on paper, terrified in the room.</p></div></div>
+      <div class="fellow"><div class="av">R</div><div><b>Rangarajan</b><span class="disc">Physics, Head of Department</span><p>Close to retirement, loyal to chalk and talk, and the fellowship&rsquo;s most honest skeptic.</p></div></div>
+      <div class="fellow"><div class="av">J</div><div><b>Joseph</b><span class="disc">Commerce, IQAC Coordinator</span><p>Buried in accreditation files, and quietly convinced they still matter.</p></div></div>
+      <div class="fellow"><div class="av">K</div><div><b>Kavya</b><span class="disc">Computer Science</span><p>Early in her career and all in on technology, sometimes more than her students need.</p></div></div>
+      <div class="fellow"><div class="av">M</div><div><b>Meera</b><span class="disc">English</span><p>A gifted teacher with a bag of unmarked scripts, running on empty.</p></div></div>
+      <div class="fellow"><div class="av">S</div><div><b>Sunita</b><span class="disc">Botany</span><p>Teaches at a remote, under-resourced college, doing far more with far less.</p></div></div>
+      <div class="fellow"><div class="av">A</div><div><b>Aloy</b><span class="disc">Hospitality and Hotel Management</span><p>A seasoned industry professional learning that knowing something is not the same as teaching it.</p></div></div>
+      <div class="fellow"><div class="av">F</div><div><b>Faiz</b><span class="disc">Management</span><p>Ambitious, overcommitted and carrying two phones, answering to too many masters.</p></div></div>
+      <div class="fellow"><div class="av">L</div><div><b>Lakshmi</b><span class="disc">Chemistry</span><p>A senior researcher at a top institute who has always treated teaching as secondary.</p></div></div>
+      <div class="fellow"><div class="av">G</div><div><b>Grace</b><span class="disc">Nursing, Vice-Principal</span><p>Trains nurses, in a profession where a gap in teaching can cost a life.</p></div></div>
+      <div class="fellow"><div class="av">T</div><div><b>Tarun</b><span class="disc">Media and Communication</span><p>The youngest in the room: his students love him, but they do not always listen to him.</p></div></div>
+      <div class="fellow"><div class="av">A</div><div><b>Anjali</b><span class="disc">Economics</span><p>Two decades in, worn down by the corridors, and wondering whether to walk away.</p></div></div>
     </div>
   </div>
 </section>
@@ -463,9 +437,9 @@ footer a:hover{color:var(--white);text-decoration:underline}
       <h2>For everyone who stands in front of a class</h2>
     </div>
     <div class="aud-grid">
-      <div class="aud"><h3>New faculty</h3><p>Who know their subject deeply but have never been taught how to hold a room.</p><a href="#signup">Start with the Prologue &rarr;</a></div>
-      <div class="aud"><h3>Experienced professors</h3><p>Looking to renew a craft they have practised, often alone, for decades.</p><a href="#signup">Start with the Prologue &rarr;</a></div>
-      <div class="aud"><h3>Deans, HoDs and academic leaders</h3><p>Who run faculty development programmes, for whom it works as a ready companion text.</p><a href="#institutions">Orders for institutions &rarr;</a></div>
+      <div class="aud"><h3>New faculty</h3><p>Who know their subject deeply but have never been taught how to hold a room.</p><a href="#fellows">Meet the fellows &rarr;</a></div>
+      <div class="aud"><h3>Experienced professors</h3><p>Looking to renew a craft they have practised, often alone, for decades.</p><a href="#foreword" data-open-foreword>Read the foreword &rarr;</a></div>
+      <div class="aud"><h3>Deans, HoDs and academic leaders</h3><p>Who run faculty development programmes, for whom it works as a ready companion text.</p><a href="https://www.instagram.com/teachinginturbulence/" target="_blank" rel="noopener">Follow for launch news &rarr;</a></div>
     </div>
     <p class="aud-note">Written for higher education, its questions apply just as powerfully to senior school teachers shaping students before they ever reach a university gate.</p>
   </div>
@@ -478,32 +452,12 @@ footer a:hover{color:var(--white);text-decoration:underline}
       <p class="eyebrow">About the author</p>
       <h2>From the cockpit to the classroom</h2>
       <p>Capt. Vaibhav Goutham Suresh writes from a path very few in academia have travelled. He began his working life in the cockpit as a commercial pilot, and went on to work across almost every corner of the aviation industry before turning to teaching and academic leadership. That journey, from flying to management to the classroom, is the reason this book sounds like no other. It is written by someone who has had to learn, unlearn and relearn his own craft in the real world, under real pressure, in a profession where mistakes carry consequences.</p>
-      <p>He holds a Commercial Pilot Licence, an MBA from IIM Bangalore and Toulouse Business School, and a degree in law, and is completing doctoral research on the Indian airline industry. Today he leads a university school and chairs academic policy across a group of non-engineering schools. His work sits at the centre of how teaching is actually shaped: redesigning programmes and curricula, reforming the way students are assessed, giving real-world experience genuine academic weight, and building the structures through which a large faculty is mentored, trained and renewed. Developing teachers is the heart of what he does, and this book grows directly out of that work.</p>
+      <p>He holds a Commercial Pilot Licence, an MBA from IIM Bangalore and Toulouse Business School, and a degree in law, and is completing doctoral research on the Indian airline industry. Today he leads a university school and chairs academic policy. His work sits at the centre of how teaching is actually shaped: redesigning programmes and curricula, reforming the way students are assessed, giving real-world experience genuine academic weight, and building the structures through which a large faculty is mentored, trained and renewed. Developing teachers is the heart of what he does, and this book grows directly out of that work.</p>
       <p>What drives him, and this book, is a simple conviction: that teaching in India deserves to be approached with the same rigour, honesty and care as any high-stakes profession. Teaching in Turbulence is his effort to place that conviction in the hands of every teacher who wants to do the work, and do it well.</p>
     </div>
   </div>
 </section>
 
-<section class="signup" id="signup">
-  <img class="storm" src="assets/storm.png" alt="">
-  <div class="wrap">
-    <div class="signup-card">
-      <div class="intro">
-        <p class="eyebrow">Free Prologue</p>
-        <h2>Start the fellowship today</h2>
-        <p>Read the Prologue free, meet the fellowship, and be first to know when the book is out.</p>
-        <ul><li>The Prologue as a PDF, straight to your inbox</li><li>A note the day the book is out</li><li>Occasional field notes for teachers, never spam</li></ul>
-      </div>
-      <form id="signupForm" novalidate>
-        <label>Your name<input type="text" name="name" placeholder="Dr. Priya Sharma" autocomplete="name"></label>
-        <label>Email address<input type="email" name="email" placeholder="you@university.edu.in" autocomplete="email" required></label>
-        <label>I am a<select name="role"><option>Faculty member</option><option>Dean, Director or HoD</option><option>IQAC or FDP coordinator</option><option>Research scholar</option><option>Other</option></select></label>
-        <button class="btn btn-primary" type="submit">Send me the Prologue <span class="arrow">&rarr;</span></button>
-        <p class="fine">Unsubscribe any time. Your email stays with us.</p>
-      </form>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
@@ -514,7 +468,7 @@ footer a:hover{color:var(--white);text-decoration:underline}
         <p class="tag">Navigating change. Finding direction. Inspiring better teaching.</p>
       </div>
       <div><h4>Explore</h4><ul><li><a href="#book">The Book</a></li><li><a href="#fellows">The Fellows</a></li><li><a href="#author">Author</a></li><li><a href="#foreword">Foreword</a></li></ul></div>
-      <div><h4>Connect</h4><ul><li><a href="#institutions">For Institutions</a></li><li><a href="#">Media Kit</a></li><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li></ul></div>
+      <div><h4>Connect</h4><ul><li><a href="#institutions">Who it is for</a></li><li><a href="https://www.instagram.com/teachinginturbulence/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
     </div>
     <div class="signoff"><em>Clear Skies and Smooth Transitions.</em><span>&copy; 2026 Capt. Vaibhav Goutham Suresh &middot; teachinginturbulence.com</span></div>
   </div>
@@ -524,17 +478,11 @@ footer a:hover{color:var(--white);text-decoration:underline}
 const btn=document.getElementById('menuBtn'),links=document.getElementById('links');
 btn.addEventListener('click',()=>{const o=links.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
 links.addEventListener('click',e=>{if(e.target.closest('a'))links.classList.remove('open')});
-const launch=new Date('2026-12-07T00:00:00+05:30');
-function tick(){let s=Math.max(0,(launch-new Date())/1000);
-  document.getElementById('d').textContent=Math.floor(s/86400);
-  document.getElementById('h').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');
-  document.getElementById('m').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');}
-tick();setInterval(tick,30000);
 const fwBtn=document.querySelector('.fw-toggle'),fwFull=document.getElementById('fwFull');
 fwBtn.addEventListener('click',()=>{const open=fwFull.hidden;fwFull.hidden=!open;fwBtn.setAttribute('aria-expanded',open);
   fwBtn.innerHTML=open?'Close the foreword <span class="arrow">&uarr;</span>':'Read the full foreword <span class="arrow">&darr;</span>';
   if(!open)document.getElementById('foreword').scrollIntoView({behavior:'smooth'});});
-document.getElementById('signupForm').addEventListener('submit',e=>{e.preventDefault();document.querySelector('#signupForm .fine').textContent='Thank you. Sign-ups open very soon, please check back shortly.'});
+document.querySelectorAll('[data-open-foreword]').forEach(a=>a.addEventListener('click',()=>{if(fwFull.hidden)fwBtn.click();}));
 </script>
 </body>
 </html>
